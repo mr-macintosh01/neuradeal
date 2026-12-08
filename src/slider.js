@@ -5,7 +5,8 @@ const list = {
     '4': 'Food Cost & Beverage Cost',
     '5': 'Разработка финансово-экономической модели',
     '6': 'Актуализация бизнес-планов',
-    '7': 'Бизнес-план развития'
+    '7': 'Бизнес-план развития',
+    '8': 'Финансово-экономическое обоснование'
 }
 
 const pages = {
@@ -15,7 +16,8 @@ const pages = {
     '4': 'food-cost-beverage-cost',
     '5': 'finansovo-ekonomicheskaya-model',
     '6': 'aktualizaciya-biznes-plana',
-    '7': 'biznes-plan-razvitiya'
+    '7': 'biznes-plan-razvitiya',
+    '8': 'finansovo-ekonomicheskoe-obosnovanie'
 }
 
 const VISIBLE = 3
